@@ -48,7 +48,7 @@
 
 ### Stack
 
-`Python` `SQL` `TypeScript` · `RAG` `FAISS` `Pinecone` `PyTorch` `LightGBM` `lifelines` · `FastAPI` `React` `Next.js` · `PostgreSQL` `Redis` `Docker`
+`Python` `SQL` `TypeScript` · `RAG` `FAISS` `Pinecone` `PyTorch` `LightGBM` `lifelines` · `FastAPI` `React` `Next.js` · `SQLite` `DuckDB` `Docker`
 
 ### Contact
 
